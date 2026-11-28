@@ -1,0 +1,10 @@
+# Static site: a single self-contained HTML file, no build step required.
+[build]
+  publish = "."
+  command = ""
+
+# There is no index.html, so serve the game at the site root.
+[[redirects]]
+  from = "/"
+  to = "/duelo-de-espadas.html"
+  status = 200
